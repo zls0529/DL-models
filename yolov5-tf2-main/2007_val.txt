@@ -1,0 +1,30 @@
+E:\yolov5-tf2-main\VOCdevkit/VOC2007/JPEGImages/c0243.jpg
+E:\yolov5-tf2-main\VOCdevkit/VOC2007/JPEGImages/c0285.jpg
+E:\yolov5-tf2-main\VOCdevkit/VOC2007/JPEGImages/c0295.jpg
+E:\yolov5-tf2-main\VOCdevkit/VOC2007/JPEGImages/c0311.jpg
+E:\yolov5-tf2-main\VOCdevkit/VOC2007/JPEGImages/c0315.jpg
+E:\yolov5-tf2-main\VOCdevkit/VOC2007/JPEGImages/c0317.jpg
+E:\yolov5-tf2-main\VOCdevkit/VOC2007/JPEGImages/c0785.jpg
+E:\yolov5-tf2-main\VOCdevkit/VOC2007/JPEGImages/c0791.jpg
+E:\yolov5-tf2-main\VOCdevkit/VOC2007/JPEGImages/c0799.jpg
+E:\yolov5-tf2-main\VOCdevkit/VOC2007/JPEGImages/c0826.jpg
+E:\yolov5-tf2-main\VOCdevkit/VOC2007/JPEGImages/c1828.jpg
+E:\yolov5-tf2-main\VOCdevkit/VOC2007/JPEGImages/c1834.jpg
+E:\yolov5-tf2-main\VOCdevkit/VOC2007/JPEGImages/c1838.jpg
+E:\yolov5-tf2-main\VOCdevkit/VOC2007/JPEGImages/c1854.jpg
+E:\yolov5-tf2-main\VOCdevkit/VOC2007/JPEGImages/c1870.jpg
+E:\yolov5-tf2-main\VOCdevkit/VOC2007/JPEGImages/c1881.jpg
+E:\yolov5-tf2-main\VOCdevkit/VOC2007/JPEGImages/c1883.jpg
+E:\yolov5-tf2-main\VOCdevkit/VOC2007/JPEGImages/c1922.jpg
+E:\yolov5-tf2-main\VOCdevkit/VOC2007/JPEGImages/n0387.jpg 770,301,807,341,0
+E:\yolov5-tf2-main\VOCdevkit/VOC2007/JPEGImages/n0393.jpg 141,424,247,509,0
+E:\yolov5-tf2-main\VOCdevkit/VOC2007/JPEGImages/n0427.jpg 646,260,705,326,0
+E:\yolov5-tf2-main\VOCdevkit/VOC2007/JPEGImages/n0890.jpg 780,659,827,709,0
+E:\yolov5-tf2-main\VOCdevkit/VOC2007/JPEGImages/n0900.jpg 728,332,791,388,0
+E:\yolov5-tf2-main\VOCdevkit/VOC2007/JPEGImages/n0908.jpg 641,498,749,623,0
+E:\yolov5-tf2-main\VOCdevkit/VOC2007/JPEGImages/n0918.jpg 708,612,779,693,0
+E:\yolov5-tf2-main\VOCdevkit/VOC2007/JPEGImages/n0925.jpg 128,333,168,412,0
+E:\yolov5-tf2-main\VOCdevkit/VOC2007/JPEGImages/n0929.jpg 191,698,291,798,0
+E:\yolov5-tf2-main\VOCdevkit/VOC2007/JPEGImages/n0931.jpg 794,471,857,534,0
+E:\yolov5-tf2-main\VOCdevkit/VOC2007/JPEGImages/n0972.jpg 729,644,809,728,0
+E:\yolov5-tf2-main\VOCdevkit/VOC2007/JPEGImages/n0976.jpg 528,653,610,770,0

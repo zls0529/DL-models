@@ -1,0 +1,27 @@
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.DS_Store
+Thumbs.db
+
+# model weights
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# common outputs
+logs/
+outputs/
+results/
+
+# datasets
+data/
+VOCdevkit/
+model_data/
+miou_out/

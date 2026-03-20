@@ -1,0 +1,262 @@
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0238.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0240.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0242.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0251.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0255.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0260.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0261.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0263.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0265.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0271.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0272.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0273.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0274.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0276.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0277.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0278.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0280.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0281.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0282.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0283.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0284.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0286.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0287.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0288.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0289.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0291.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0292.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0293.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0294.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0296.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0298.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0302.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0303.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0304.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0308.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0313.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0314.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0316.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0319.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0321.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0322.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0323.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0324.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0776.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0777.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0778.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0779.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0780.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0782.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0783.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0786.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0787.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0788.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0789.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0790.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0792.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0794.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0795.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0796.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0797.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0798.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0800.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0801.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0803.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0804.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0805.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0806.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0807.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0809.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0817.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0829.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0830.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0832.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0834.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0837.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c0842.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1298.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1299.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1300.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1301.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1302.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1305.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1306.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1307.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1309.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1311.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1312.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1790.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1812.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1817.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1818.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1819.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1820.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1821.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1823.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1826.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1827.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1829.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1831.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1832.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1833.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1835.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1836.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1837.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1839.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1841.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1842.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1843.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1844.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1845.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1846.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1848.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1849.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1852.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1855.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1856.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1857.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1858.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1859.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1860.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1861.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1862.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1863.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1864.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1865.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1866.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1868.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1871.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1872.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1873.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1874.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1875.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1876.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1877.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1878.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1879.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1880.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1882.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1884.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1885.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1888.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1889.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1890.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1892.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1893.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1894.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1902.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1905.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1906.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1919.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1921.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/c1925.jpg
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0372.jpg 118,601,212,661,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0373.jpg 223,470,277,526,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0375.jpg 104,492,157,541,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0376.jpg 295,607,361,667,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0378.jpg 702,547,755,623,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0381.jpg 567,624,644,712,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0382.jpg 685,449,708,477,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0383.jpg 767,402,864,511,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0385.jpg 710,525,750,578,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0386.jpg 710,752,739,789,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0389.jpg 703,391,790,473,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0390.jpg 97,719,137,759,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0391.jpg 206,322,245,361,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0392.jpg 280,385,319,432,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0394.jpg 354,251,425,329,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0397.jpg 241,417,332,501,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0398.jpg 681,228,735,288,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0399.jpg 101,717,163,771,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0400.jpg 145,570,202,636,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0401.jpg 185,336,229,369,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0402.jpg 787,315,831,361,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0404.jpg 691,411,746,472,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0409.jpg 837,734,884,771,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0410.jpg 196,596,242,633,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0411.jpg 230,345,278,393,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0412.jpg 131,665,208,731,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0413.jpg 891,625,923,672,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0415.jpg 195,359,260,405,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0416.jpg 847,525,886,574,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0417.jpg 152,638,223,708,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0418.jpg 302,468,383,552,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0420.jpg 213,451,248,488,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0421.jpg 677,685,750,755,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0423.jpg 149,418,188,455,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0424.jpg 844,588,880,632,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0426.jpg 771,443,844,517,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0428.jpg 171,201,230,259,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0429.jpg 717,515,790,571,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0430.jpg 818,668,849,702,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0431.jpg 207,741,285,813,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0432.jpg 176,334,218,381,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0433.jpg 705,356,769,442,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0434.jpg 603,274,714,373,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0437.jpg 190,698,237,741,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0438.jpg 166,364,207,408,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0439.jpg 754,315,837,405,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0440.jpg 288,169,406,307,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0441.jpg 141,365,213,444,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0444.jpg 130,444,166,480,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0445.jpg 97,652,196,748,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0862.jpg 807,646,842,691,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0884.jpg 627,400,678,442,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0885.jpg 107,678,204,775,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0886.jpg 704,474,745,517,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0887.jpg 141,738,184,773,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0888.jpg 740,324,754,338,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0889.jpg 234,185,280,229,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0891.jpg 642,637,687,686,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0892.jpg 129,290,174,334,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0893.jpg 888,742,933,789,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0894.jpg 253,516,292,543,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0895.jpg 88,414,158,488,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0896.jpg 563,571,640,646,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0897.jpg 329,587,373,632,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0899.jpg 82,331,136,450,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0901.jpg 103,636,140,688,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0902.jpg 239,563,329,641,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0903.jpg 737,409,801,490,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0905.jpg 671,408,731,477,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0906.jpg 336,614,387,671,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0907.jpg 206,565,245,616,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0909.jpg 785,595,827,639,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0910.jpg 96,593,144,637,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0911.jpg 909,721,944,766,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0912.jpg 157,581,183,609,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0914.jpg 663,137,770,275,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0915.jpg 170,740,212,797,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0916.jpg 692,433,739,475,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0917.jpg 749,596,804,665,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0919.jpg 720,459,761,503,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0920.jpg 311,170,343,202,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0921.jpg 168,457,224,497,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0922.jpg 150,260,239,350,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0924.jpg 736,556,767,596,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0926.jpg 688,396,746,452,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0927.jpg 187,539,332,670,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0928.jpg 313,505,382,578,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0930.jpg 207,540,261,583,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0933.jpg 139,424,274,560,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0935.jpg 220,561,256,604,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0936.jpg 799,204,848,262,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0937.jpg 285,360,334,410,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0939.jpg 869,667,916,731,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0940.jpg 771,410,816,455,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0941.jpg 662,717,724,774,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0942.jpg 335,699,395,759,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0943.jpg 722,526,761,565,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0944.jpg 178,588,204,615,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0945.jpg 369,644,425,700,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0946.jpg 790,526,849,599,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0947.jpg 148,296,186,333,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0948.jpg 134,674,177,725,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0949.jpg 149,493,217,577,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0950.jpg 823,474,867,517,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0951.jpg 154,566,205,617,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0952.jpg 261,258,310,297,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0953.jpg 707,398,755,444,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0954.jpg 216,298,253,321,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0955.jpg 798,517,837,556,0
+C:\Users\Administrator\Desktop\yolov4-pytorch-master\VOCdevkit/VOC2007/JPEGImages/n0990.jpg 608,275,662,324,0
